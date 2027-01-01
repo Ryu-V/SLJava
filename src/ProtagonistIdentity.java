@@ -3,12 +3,12 @@ public class ProtagonistIdentity {
 
             String nameProtagonist = "Aiden Pearce";
             int ageProtagonist = 39;
-            double heightProtagnist = 1.88;
+            double heightProtagonist = 1.88;
             boolean isWanted = true;
 
             System.out.println("Name: " + nameProtagonist);
             System.out.println("Age: " + ageProtagonist);
-            System.out.println("Height: " + heightProtagnist);
+            System.out.println("Height: " + heightProtagonist);
             System.out.println("Wanted Status: " + isWanted);
         }
 }
